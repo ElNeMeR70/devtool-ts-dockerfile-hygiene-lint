@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-dockerfile-hygiene-lint",
+  "version": "1.0.0",
+  "description": "Dockerfile Security & Image Slimming Linter",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-dockerfile-hygiene-lint": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-dockerfile-hygiene-lint"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
